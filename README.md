@@ -6,14 +6,14 @@ Each member owns one area of the system from start to finish: its part of the de
 
 | Member | Area | Shared role |
 |---|---|---|
-| [Member 1 name] | Accounts and Security | Repo and Database Lead |
-| [Member 2 name] | Stock, Orders and Complaints | Scrum Master |
-| [Member 3 name] | Prescriptions and Patients | Testing Lead |
-| [Member 4 name] | Payments and Reports | Documentation Lead |
+| [Rebecca] | Accounts and Security | Repo and Database Lead |
+| [Mahmoud] | Stock, Orders and Complaints | CRUD & Complaints |
+| [Mazen] | Prescriptions and Patients | Testing Lead |
+| [Yassin] | Payments and Reports | Documentation Lead |
 
 ---
 
-## Member 1: [Name] – Accounts and Security
+## Member 1: [Rebecca] – Accounts and Security
 
 **What it does:**
 Controls who can get into the system and what they're allowed to do. Builds the login screen, creates the 5 staff roles (Counter Assistant, Stock Manager, Finance Manager, Lead Pharmacist, System Manager), and makes sure each role only sees its own screens. Keeps the audit log, a record of who did what and when. Sets up the database that everyone else uses.
@@ -26,7 +26,7 @@ Sets up the GitHub repo, checks other members' code before it's merged, and keep
 
 ---
 
-## Member 2: [Name] – Stock, Orders and Complaints
+## Member 2: [Mahmoud] – Stock, Orders and Complaints
 
 **What it does:**
 Controls the medicines. Adds, edits and removes medicines (name, dosage, purpose, expiry date), warns when stock is low or close to expiry, and orders more from suppliers, following each order from placed to processing to dispatched. Also handles complaints: a patient reports a problem, it's given a category and severity level, assigned to a staff member, and its status is tracked until it's resolved.
@@ -39,7 +39,7 @@ Runs the team meetings, keeps the task board up to date, and tracks progress in 
 
 ---
 
-## Member 3: [Name] – Prescriptions and Patients
+## Member 3: [Mazen] – Prescriptions and Patients
 
 **What it does:**
 Controls what happens at the counter. Records patients and their prescriptions, checks they are who they say they are (name, date of birth, postcode), and sends restricted medicines to the Lead Pharmacist to approve before they're handed over. Also handles patients asking for a non-prescription medicine to be ordered, or asking to speak to the pharmacist about symptoms.
@@ -52,7 +52,7 @@ Sets up automated testing (pytest) and collects everyone's test cases into one f
 
 ---
 
-## Member 4: [Name] – Payments and Reports
+## Member 4: [Yassin] – Payments and Reports
 
 **What it does:**
 Controls the money and the reports. Produces bills and receipts, checks whether a patient doesn't have to pay (under 16, over 60, certain medical conditions), and handles authorised returns and refunds. Payments are simulated, so there's no real payment system. Builds reports, such as sales, spending vs earnings, most-requested medicines and complaints, with filters, and exports them to PDF or CSV.
@@ -70,4 +70,3 @@ Writes the Agile methodology report and combines all the diagrams (use case, cla
 - Agreeing the shared classes (e.g. User, Medicine, Patient) and the design pattern / SOLID approach
 - Combining everyone's parts into one use case diagram and one class diagram
 - Connecting all parts into the main role-based dashboards
-- Preparing and rehearsing the demo
